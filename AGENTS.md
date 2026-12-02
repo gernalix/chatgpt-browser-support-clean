@@ -15,3 +15,5 @@ src/chatgpt_rdc_supervisor/browser.py owns bounded browser channel/page/composer
 Run the declared fixture checks inside the isolated environment. Do not use
 real credentials, data, browser sessions, notifications or services as fixtures.
 Source integration is distinct from installation or live consumer acceptance.
+
+Per diagnosi, verifiche e passaggio di consegne consulta la [procedura per agenti](README.md#procedura-per-agenti).
